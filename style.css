@@ -1,0 +1,56 @@
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+.heading h6 {
+  color: #ff4968;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: capitalize;
+  text-align: center;
+  margin: 40px 0;
+}
+.doctor-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #002856;
+  padding: 20px 20px;
+}
+/* #doctor-blog {
+  margin: 0 100px;
+} */
+#doctor-blog {
+  text-align: center; /* centers inline-block children */
+}
+#doctor-blog .blog-item {
+  display: inline-block;
+  width: 300px;
+  height: auto;
+  border: 1px solid #eeee;
+  margin: 10px;
+  box-shadow: 3px 3px 10px #eeeeee;
+}
+#doctor-blog .blog-item img {
+  width: 100%;
+  background-size: cover;
+  margin-bottom: 10px;
+}
+
+.heading h1 {
+  color: #002856;
+  text-align: center;
+  text-transform: capitalize;
+  line-height: 50px;
+  margin-bottom: 50px;
+}
+#doctor-blog .blog-item p {
+  font-size: 16px;
+  color: #4d4d4d;
+  padding: 0 20px 20px 20px;
+}
